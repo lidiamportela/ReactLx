@@ -4,7 +4,7 @@ import ButtonComponent from "./ButtonComponent.jsx";
 export default function FirstComponent() {
   return (
     <>
-      <p>Primeiro componente de React!</p>
+      {/* <p>Primeiro componente de React!</p> */}
       
       <ButtonComponent functionForClick={() => alert('Registar clicked!')}> Registar </ButtonComponent>
  

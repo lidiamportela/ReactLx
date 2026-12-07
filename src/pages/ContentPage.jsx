@@ -2,11 +2,9 @@ import { useState } from "react";
 import heroImg from "../assets/hero.png";
 import reactLogo from "../assets/react.svg";
 import viteLogo from "../assets/vite.svg";
-import FirstComponent from "../components/FirstComponent";
 import MainGoal from "../components/MainGoal";
 import Card from "../components/Card";
 import CourseGoal from "../components/CourseGoal";
-import Login from "../components/auth/Login";
 import Discount from "../components/Discount";
 import Delete from "../components/Delete";
 import CardBox from "../components/cards/CardBox";
@@ -24,9 +22,6 @@ export default function ContentPage(){
       <ShoppingList />
       <CardBox/>
      
-      <FirstComponent />
-      <Login user="Lidia" />
-
       <CourseGoal {...cGoalsData} />
 
       <MainGoal objetivo={goals[0]} />
