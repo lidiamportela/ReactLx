@@ -1,0 +1,15 @@
+.course-card {
+  background-color: #1d4949;
+  border-left: 4px solid #f2c14e;
+  color: #ffffff;
+}
+
+.course-card:hover {
+  background-color: #255c5c;
+  color: #ffffff;
+}
+
+.course-card span:last-child {
+  color: #f2c14e;
+  font-size: 0.9rem;
+}

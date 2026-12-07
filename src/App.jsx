@@ -15,17 +15,23 @@ import GiftDetail from "./pages/GiftDetail";
 const routes = createBrowserRouter([
   {
     path: "/",
-    errorElement: <ErrorPage />,
     element: <FrontOffice />,
+    errorElement: <ErrorPage />, //caso o próprio layout falhe
     children: [
-      { path: "/", element: <Homepage /> },
-      { path: "/content", element: <ContentPage /> },
-      { path: "/courses", element: <CoursesList /> },
-      { path: "/course-detail/:name", element: <CourseDetail /> },
-      { path: "/gifts", element: <GiftsPage /> },
-      { path: "/gift-detail/:id", element: <GiftDetail /> },
-    ]
-  }
+      {
+        errorElement: <ErrorPage />, //erros de cód nas pág's ficam dentro do layout
+        children: [
+          { path: "/", element: <Homepage /> },
+          { path: "/content", element: <ContentPage /> },
+          { path: "/courses", element: <CoursesList /> },
+          { path: "/course-detail/:name", element: <CourseDetail /> },
+          { path: "/gifts", element: <GiftsPage /> },
+          { path: "/gift-detail/:id", element: <GiftDetail /> },
+          { path: "*", element: <ErrorPage /> }, //endereços q não existem
+        ],
+      },
+    ],
+  },
 ]);
 
 function App() {

@@ -19,4 +19,19 @@
   color: white;
 }
 
- 
+.course-goal menu {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 16px 0 20px;
+}
+
+.btn.btn-primary {
+  margin-bottom: 10px;
+}
+
+.course-goal menu .btn.btn-primary {
+  margin-bottom: 0;
+}

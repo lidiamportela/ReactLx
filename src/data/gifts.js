@@ -30,6 +30,6 @@ export const prendas = [
     nome: 'Lego II',
     preco: 89,
     loja: 'Continente',
-    detalhes: 'Lego: Casa Assombrada',
+    detalhes: 'Lego - Casa Assombrada',
   },
 ];

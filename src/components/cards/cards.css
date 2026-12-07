@@ -1,7 +1,29 @@
+.cards-section {
+  margin: 40px 0;
+}
+
+.cards-box {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
 .c-card {
-    padding: 2em;
-    width: 20%;
-    background-color: antiquewhite;
-    color: black;
-    margin: 0px auto;
+  padding: 24px;
+  background-color: antiquewhite;
+  color: black;
+  border-radius: 8px;
+}
+
+.c-card h3 {
+  font-size: 22px;
+}
+
+.c-card h6 {
+  font-weight: normal;
+  line-height: 1.4;
+}
+
+.c-card img {
+  margin-top: 12px;
 }

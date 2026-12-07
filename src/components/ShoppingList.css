@@ -1,7 +1,12 @@
 .shopping-list {
   background-color: #181818;
   color: white;
-  padding: 8px;
-  margin: 0 auto;
-  width: 300px;  
+  padding: 24px;
+  margin: 0 auto 40px;
+  max-width: 300px;
+  border-radius: 8px;
+}
+
+.shopping-list p {
+  margin: 8px 0;
 }

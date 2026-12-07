@@ -93,3 +93,17 @@ fieldset {
     justify-content: flex-end;
     gap: 1rem;
 }
+
+.form-actions .btn,
+.form-actions .btn:hover,
+.form-actions .btn:focus,
+.form-actions .btn:active {
+  color: #f7f4f4;
+}
+
+@media (max-width: 480px) {
+  .login-form {
+    padding: 1.25rem;
+    margin: 1.5rem auto;
+  }
+}

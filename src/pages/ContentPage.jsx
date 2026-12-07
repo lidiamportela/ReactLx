@@ -11,17 +11,17 @@ import CardBox from "../components/cards/CardBox";
 import ShoppingList from "../components/ShoppingList";
 import { goals, userData, cGoalsData } from "../data/ourData";
 
-export default function ContentPage(){
+export default function ContentPage() {
 
-    const [count, setCount] = useState(0);
+  const [count, setCount] = useState(0);
 
-    return (
-    <>
-    <h6>Conteúdos</h6>
+  return (
 
+    <div className="content-page">
+      <h2 className="text-center mt-0 mb-5">Conteúdos</h2>
       <ShoppingList />
-      <CardBox/>
-     
+      <CardBox />
+
       <CourseGoal {...cGoalsData} />
 
       <MainGoal objetivo={goals[0]} />
@@ -31,7 +31,7 @@ export default function ContentPage(){
       <Delete />
 
       <section id="center">
- 
+
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
@@ -51,23 +51,23 @@ export default function ContentPage(){
           Count is {count}
         </button>
       </section>
- 
+
       <div className="ticks"></div>
- 
+
       <section id="next-steps">
-        <Card 
-        firstName={userData.firstName} 
-        lastName={userData.lastName} 
-        title={userData.title} 
+        <Card
+          firstName={userData.firstName}
+          lastName={userData.lastName}
+          title={userData.title}
         />
-        <Card firstName= "Bruno" title="Coordenador" />
-        <Card firstName= "António" title="Formador" />
+        <Card firstName="Bruno" title="Coordenador" />
+        <Card firstName="António" title="Formador" />
 
       </section>
- 
+
       <div className="ticks"></div>
       <section id="spacer"></section>
-    </>
 
+    </div>
   );
 }

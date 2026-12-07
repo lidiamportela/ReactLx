@@ -62,6 +62,41 @@
   border-color: green;
 }
 
+.btn.btn-primary,
+.btn.btn-primary:hover,
+.btn.btn-primary:focus,
+.btn.btn-primary:focus-visible,
+.btn.btn-primary:active,
+.btn.btn-primary.active,
+.btn.btn-primary:active:focus,
+.btn.btn-primary.active:focus-visible,
+.btn.btn-primary:active:hover {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #142f2f ;
+  box-shadow: none;
+}
+
+.btn.btn-primary:hover,
+.btn.btn-primary:focus,
+.btn.btn-primary:active {
+  background-color: #e9ecef;
+  border-color: #e9ecef;
+  color: #142f2f;
+}
+
+.btn.btn-primary.active-btn,
+.btn.btn-primary.active-btn:hover,
+.btn.btn-primary.active-btn:focus,
+.btn.btn-primary.active-btn:focus-visible,
+.btn.btn-primary.active-btn:active,
+.btn.btn-primary.active-btn.active {
+  background-color: green;
+  border-color: green;
+  color: #ffffff;
+  box-shadow: none;
+}
+
 
 /* form */
 .login-form .control-row {
@@ -72,7 +107,8 @@
 }
 
 .login-form .control {
-  width: 15rem;
+  width: 100%;
+  max-width: 15rem;
 }
 
 .login-form .form-actions {

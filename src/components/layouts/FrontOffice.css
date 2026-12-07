@@ -40,3 +40,21 @@
   color: #9bafaf;
   font-size: 14px;
 }
+
+.navbar-layout > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+}
+
+.navbar-layout a {
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .navbar-layout {
+    justify-content: center;
+    text-align: center;
+  }
+}

@@ -1,0 +1,81 @@
+.gifts-page {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.gifts-page h2 {
+  margin-bottom: 20px;
+}
+
+/* botões dos responsáveis */
+.gifts-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+/* lista de prendas */
+.gifts-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.gift-item {
+  display: block;
+  padding: 20px;
+  border-radius: 8px;
+  border-top: 4px solid #b3261e;
+  background: #1d4949;
+  color: white;
+  text-decoration: none;
+}
+
+.gift-item:hover {
+  background: #255c5c;
+  color: white;
+}
+
+.gift-item span {
+  display: block;
+  color: #9bafaf;
+  font-size: 14px;
+}
+
+.gifts-empty {
+  color: #9bafaf;
+}
+
+/* página de detalhe */
+.gift-detail {
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 8px;
+  border-top: 6px solid #b3261e;
+  background: #1d4949;
+  color: white;
+  text-align: left;
+}
+
+.gift-detail h2 {
+  color: white;
+}
+
+.gift-detail p {
+  margin: 8px 0;
+}
+
+.gift-price {
+  font-size: 28px;
+  font-weight: bold;
+  color: #f2c14e;
+}
+
+.gift-detail a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #f2c14e;
+}
