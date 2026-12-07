@@ -1,0 +1,18 @@
+#alert {
+  background-color: #755f64;
+  border: 1px solid crimson;
+  color: white;
+  text-align: center;
+  padding: 24px;
+  width: 300px;
+  margin: 20px auto;
+  cursor: pointer;
+}
+
+#alert button {
+  background-color: #510016;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 24px;
+}
