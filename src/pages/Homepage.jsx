@@ -5,6 +5,7 @@ export default function Homepage(){
         <h6>As minhas funcionalidades</h6> <br />
         <Link to="/content">Conteúdo</Link> <br />
         <Link to="/courses">Cursos</Link> <br />
+        <Link to="/gifts">Prendas de Natal</Link> <br />
     </div>
 }
  

@@ -93,8 +93,3 @@ fieldset {
     justify-content: flex-end;
     gap: 1rem;
 }
-
-.btn.active-btn {
-  background-color: green;
-  border-color: green;
-}

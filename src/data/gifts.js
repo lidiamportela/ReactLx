@@ -1,7 +1,7 @@
 export const responsaveis = [
   { id: 'lidia', nome: 'Lidia' },
   { id: 'anonimo', nome: 'Anonimo' },
-  { id: 'caramelo', nome: 'Caramelo' }, //vai ter lista vazia
+  { id: 'caramelo', nome: 'Caramelo' }, 
 ];
 
 export const prendas = [
@@ -27,7 +27,7 @@ export const prendas = [
     id: 3,
     responsavel: 'lidia',
     destinatario: 'namorado',
-    nome: 'Lego',
+    nome: 'Lego II',
     preco: 89,
     loja: 'Continente',
     detalhes: 'Lego: Casa Assombrada',

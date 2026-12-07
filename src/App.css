@@ -56,6 +56,13 @@
   }
 }
 
+
+.btn.active-btn {
+  background-color: green;
+  border-color: green;
+}
+
+
 /* form */
 .login-form .control-row {
   display: flex;
