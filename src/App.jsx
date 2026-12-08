@@ -16,10 +16,10 @@ const routes = createBrowserRouter([
   {
     path: "/",
     element: <FrontOffice />,
-    errorElement: <ErrorPage />, //caso o próprio layout falhe
+    // errorElement: <ErrorPage />, //caso o próprio layout falhe
     children: [
       {
-        errorElement: <ErrorPage />, //erros de cód nas pág's ficam dentro do layout
+        // errorElement: <ErrorPage />, //erros de cód nas pág's ficam dentro do layout
         children: [
           { path: "/", element: <Homepage /> },
           { path: "/content", element: <ContentPage /> },
