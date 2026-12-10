@@ -6,6 +6,10 @@ const links = [
   { to: "/content", label: "Conteúdos" },
   { to: "/courses", label: "Cursos" },
   { to: "/gifts", label: "Prendas de Natal" },
+  { to: "/rick-and-morty", label: "Rick and Morty" },
+  { to: "/Holidays", label: "Holidays" },
+  { to: "/registo", label: "Signup" },
+
 ];
 
 export default function FrontOffice() {

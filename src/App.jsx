@@ -11,6 +11,9 @@ import CoursesList from "./pages/CoursesList";
 import CourseDetail from "./pages/CourseDetail";
 import GiftsPage from "./pages/GiftsPage";
 import GiftDetail from "./pages/GiftDetail";
+import RickAndMortyPage from "./pages/RickAndMortyPage";
+import Holidays from "./pages/Holidays";
+import Signup from "./pages/auth/Signup";
 
 const routes = createBrowserRouter([
   {
@@ -27,6 +30,9 @@ const routes = createBrowserRouter([
           { path: "/course-detail/:name", element: <CourseDetail /> },
           { path: "/gifts", element: <GiftsPage /> },
           { path: "/gift-detail/:id", element: <GiftDetail /> },
+          { path: "/rick-and-morty", element: <RickAndMortyPage /> },
+          { path: "/Holidays", element: <Holidays /> },
+          { path: "/registo", element: <Signup /> },
           { path: "*", element: <ErrorPage /> }, //endereços q não existem
         ],
       },
