@@ -14,6 +14,7 @@ import GiftDetail from "./pages/GiftDetail";
 import RickAndMortyPage from "./pages/RickAndMortyPage";
 import Holidays from "./pages/Holidays";
 import Signup from "./pages/auth/Signup";
+import AddPlace from "./pages/AddPlace";
 
 const routes = createBrowserRouter([
   {
@@ -33,6 +34,7 @@ const routes = createBrowserRouter([
           { path: "/rick-and-morty", element: <RickAndMortyPage /> },
           { path: "/Holidays", element: <Holidays /> },
           { path: "/registo", element: <Signup /> },
+          { path: "/add-place", element: <AddPlace /> },
           { path: "*", element: <ErrorPage /> }, //endereços q não existem
         ],
       },

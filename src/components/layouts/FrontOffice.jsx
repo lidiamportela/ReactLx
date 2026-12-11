@@ -9,6 +9,7 @@ const links = [
   { to: "/rick-and-morty", label: "Rick and Morty" },
   { to: "/Holidays", label: "Holidays" },
   { to: "/registo", label: "Signup" },
+  { to: "/add-place", label: "AddPlace" },
 
 ];
 

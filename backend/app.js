@@ -75,6 +75,27 @@ app.post("/login", async (req, res) => {
   res.json(AuthUser);
 });
 
+// rota AddPlace
+app.post("/add-places", async (req, res) => {
+  const fileContent = await fs.readFile("./data/places.json");
+  const places = JSON.parse(fileContent);
+
+  const { title, image } = req.body;
+
+  // cria o id
+  const newPlace = {
+    id: `p${places.length + 1}`,
+    title,
+    image,
+  };
+
+  places.push(newPlace);
+
+  await fs.writeFile("./data/places.json", JSON.stringify(places, null, 2));
+  res.status(200).json({ message: "Place Inserted!" });
+});
+
+
 // 404
 app.use((req, res, next) => {
   if (req.method === "OPTIONS") {

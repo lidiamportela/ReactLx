@@ -47,9 +47,7 @@ export default function Signup() {
             // opcional: mostrar erro ao utilizador com um useState
         }
 
-
-
-
+        
     }
 
      return (
