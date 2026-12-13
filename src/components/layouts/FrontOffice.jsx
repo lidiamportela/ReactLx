@@ -1,5 +1,7 @@
-import { NavLink, Outlet } from "react-router-dom";
+import { NavLink, Outlet, useNavigate } from "react-router-dom";
+import { useAuth } from "../../contexts/AuthContext";
 import "./FrontOffice.css";
+
 
 const links = [
   { to: "/", label: "Início" },
@@ -8,12 +10,21 @@ const links = [
   { to: "/gifts", label: "Prendas de Natal" },
   { to: "/rick-and-morty", label: "Rick and Morty" },
   { to: "/Holidays", label: "Holidays" },
-  { to: "/registo", label: "Signup" },
+  // { to: "/registo", label: "Signup" },
   { to: "/add-place", label: "AddPlace" },
+  // { to: "/login", label: "Login" },
 
 ];
 
 export default function FrontOffice() {
+  const { user, logout } = useAuth();
+  const navigate = useNavigate();
+
+  function handleLogout() {
+    logout();
+    navigate("/", { state: { message: "Sessão terminada. Até breve! 👋" } });
+  }
+
   return (
     <>
       <nav className="navbar-layout">
@@ -25,6 +36,15 @@ export default function FrontOffice() {
               {link.label}
             </NavLink>
           ))}
+
+          {!user && (
+            <NavLink to="/login" end>
+              Login
+            </NavLink>
+          )}
+
+          {user && <button onClick={handleLogout}>Logout</button>}
+
         </div>
       </nav>
 
@@ -38,4 +58,3 @@ export default function FrontOffice() {
     </>
   );
 }
- 

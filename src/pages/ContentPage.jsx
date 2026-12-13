@@ -10,6 +10,8 @@ import Delete from "../components/Delete";
 import CardBox from "../components/cards/CardBox";
 import ShoppingList from "../components/ShoppingList";
 import { goals, userData, cGoalsData } from "../data/ourData";
+import Login from "../components/auth/Login";
+import FirstComponent from "../components/FirstComponent";
 
 export default function ContentPage() {
 
@@ -29,6 +31,8 @@ export default function ContentPage() {
       <MainGoal objetivo={goals[2]} />
       <Discount />
       <Delete />
+      <Login user="Lidia" />
+      <FirstComponent />
 
       <section id="center">
 

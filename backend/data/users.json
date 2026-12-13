@@ -33,5 +33,12 @@
     "password": "olaola",
     "termsAndConditions": true,
     "role": "student"
+  },
+  {
+    "name": "a",
+    "email": "a@email.com",
+    "password": "a@email.com",
+    "termsAndConditions": true,
+    "role": "student"
   }
 ]
